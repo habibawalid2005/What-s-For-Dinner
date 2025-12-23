@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>What's For Dinner</title>
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+      <div class="container px-4 w-75 m-auto">
+        <!-- LEFT -->
+        <div class="navbar-brand d-flex align-items-center gap-3">
+          <span class="logo-circle">
+            <i class="fa-solid fa-utensils"></i>
+          </span>
+          <div class="lh-sm">
+            <span class="fw-bold d-block">What's For Dinner</span>
+            <small class="text-muted">Your daily meal inspiration</small>
+          </div>
+        </div>
+
+        <!-- TOGGLER (☰) -->
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarOptions"
+          aria-controls="navbarOptions"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <i class="fa-solid fa-bars fs-4"></i>
+        </button>
+
+        <!-- OPTIONS -->
+        <div class="collapse navbar-collapse" id="navbarOptions">
+          <div class="d-flex align-items-center gap-4 ms-auto mt-3 mt-lg-0">
+            <i class="fa-regular fa-bookmark fs-5 text-secondary"></i>
+            <i class="fa-solid fa-rotate-left fs-5 text-secondary"></i>
+            <i class="fa-solid fa-gear fs-5 text-secondary"></i>
+            <img
+              src="css/images/avatar-2.jpg"
+              class="rounded-circle"
+              width="34"
+              height="34"
+              alt="profile"
+            />
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="my-5">
+      <div class="container w-75 m-auto">
+        <div class="row sce-content rounded-4">
+          <div class="col-md-5">
+            <div class="box-img h-100 position-relative">
+              <img
+                src="css/images/food1.jpg"
+                class="img-fluid h-100 w-100 object-fit-cover rounded-4"
+                alt=""
+              />
+              <div
+                style="top: 20px; left: 20px"
+                class="bg-white rounded-5 p-2 shadow-lg position-absolute d-flex align-items-center"
+              >
+                <i style="color: gold" class="fa-solid fa-star"></i>
+                <span>4.6 <span class="text-muted">(278 reviews)</span></span>
+              </div>
+              <div
+                style="bottom: 20px; left: 20px; right: 20px"
+                class="bg-white rounded-5 py-3 shadow-lg position-absolute text-center"
+              >
+                <div class="row">
+                  <div class="col-4">
+                    <div class="icon-box" style="color: #ff6900">
+                      <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <small>Prep Time</small>
+                    <p>10 min</p>
+                  </div>
+                  <div class="col-4">
+                    <div class="icon-box" style="color: #fb2c36">
+                      <i class="fa-solid fa-fire-burner"></i>
+                    </div>
+                    <small>Cook Time</small>
+                    <p>5 min</p>
+                  </div>
+                  <div class="col-4">
+                    <div class="icon-box" style="color: #2b7fff">
+                      <i class="fa-solid fa-users"></i>
+                    </div>
+                    <small>Servings</small>
+                    <p>2 people</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-md-7 h-100 right-content overflow-y-auto d-flex flex-column gap-4"
+          >
+            <header
+              class="recipe-header d-flex justify-content-between align-items-start py-4"
+            >
+              <!-- Left -->
+              <div>
+                <div class="badges mb-2">
+                  <span class="badge easy">Easy</span>
+                  <span class="badge american">American</span>
+                </div>
+
+                <h1 class="recipe-title">Classic Beef Burger</h1>
+                <p class="recipe-desc">
+                  Juicy homemade burger with all the fixings
+                </p>
+              </div>
+
+              <!-- Right Icons -->
+              <div class="header-icons">
+                <button class="icon-btn">
+                  <i class="fa-regular fa-bookmark"></i>
+                </button>
+
+                <button class="icon-btn">
+                  <i class="fa-solid fa-share-nodes"></i>
+                </button>
+              </div>
+            </header>
+            <!-- Tabs -->
+            <ul class="nav nav-pills custom-tabs mb-3">
+              <li class="nav-item">
+                <button
+                  class="nav-link active"
+                  data-bs-toggle="pill"
+                  data-bs-target="#ingredients"
+                >
+                  <i class="fa-solid fa-list"></i> Ingredients
+                </button>
+              </li>
+
+              <li class="nav-item">
+                <button
+                  class="nav-link"
+                  data-bs-toggle="pill"
+                  data-bs-target="#instructions"
+                >
+                  <i class="fa-solid fa-book"></i> Instructions
+                </button>
+              </li>
+
+              <li class="nav-item">
+                <button
+                  class="nav-link"
+                  data-bs-toggle="pill"
+                  data-bs-target="#nutrition"
+                >
+                  <i class="fa-solid fa-chart-pie"></i> Nutrition
+                </button>
+              </li>
+
+              <li class="nav-item">
+                <button
+                  class="nav-link"
+                  data-bs-toggle="pill"
+                  data-bs-target="#tips"
+                >
+                  <i class="fa-solid fa-lightbulb"></i> Chef's Tips
+                </button>
+              </li>
+            </ul>
+
+            <!-- Content -->
+            <div class="tab-content overflow-y-auto right-content">
+              <!-- Ingredients -->
+              <div
+                class="tab-pane fade show active"
+                id="ingredients"
+                style="background: var(--light-bg)"
+              >
+                <ul class="ingredients-list">
+                  <li><span>1</span>300g pizza dough</li>
+                  <li><span>2</span>200g crushed tomatoes</li>
+                  <li><span>3</span>250g fresh mozzarella</li>
+                  <li><span>4</span>Fresh basil leaves</li>
+                  <li><span>5</span>2 tablespoons olive oil</li>
+                  <li><span>6</span>2 cloves garlic, minced</li>
+                  <li><span>7</span>Salt and pepper to taste</li>
+                  <li><span>8</span>Parmesan cheese for topping</li>
+                </ul>
+              </div>
+
+              <!-- Instructions -->
+              <div class="tab-pane fade" id="instructions">
+                <ul class="instructions-list">
+                  <li>
+                    <span>1</span>1 Slice eggplants, salt them, and let sit for
+                    30 minutes. Rinse and pat dry.
+                  </li>
+                  <li>
+                    <span>2</span>Brush eggplant slices with olive oil, grill or
+                    bake until softened.
+                  </li>
+                  <li>
+                    <span>3</span> Cook ground lamb with onion and garlic. Add
+                    tomatoes, cinnamon, oregano. Simmer 20 minutes.
+                  </li>
+                  <li><span>4</span>Preheat oven to 180°C (350°F).</li>
+                  <li>
+                    <span>5</span> Layer in baking dish: eggplant, meat sauce,
+                    eggplant, meat sauce. Top with béchamel and parmesan.
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Nutrition -->
+              <div class="tab-pane fade" id="nutrition">
+                <div class="row g-3 nutrition-cards">
+                  <div class="col-md-6">
+                    <div class="nutrition-card">
+                      <div class="icon bg-orange">
+                        <i class="fa-solid fa-fire"></i>
+                      </div>
+                      <div class="text">
+                        <span>Calories</span>
+                        <strong>650 kcal</strong>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <div class="nutrition-card">
+                      <div class="icon bg-blue">
+                        <i class="fa-solid fa-dumbbell"></i>
+                      </div>
+                      <div class="text">
+                        <span>Protein</span>
+                        <strong>38g</strong>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <div class="nutrition-card">
+                      <div class="icon bg-yellow">
+                        <i class="fa-solid fa-wheat-awn"></i>
+                      </div>
+                      <div class="text">
+                        <span>Carbohydrates</span>
+                        <strong>42g</strong>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <div class="nutrition-card">
+                      <div class="icon bg-red">
+                        <i class="fa-solid fa-droplet"></i>
+                      </div>
+                      <div class="text">
+                        <span>Fat</span>
+                        <strong>35g</strong>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <div class="nutrition-card">
+                      <div class="icon bg-green">
+                        <i class="fa-solid fa-leaf"></i>
+                      </div>
+                      <div class="text">
+                        <span>Fiber</span>
+                        <strong>2g</strong>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <div class="nutrition-card">
+                      <div class="icon bg-pink">
+                        <i class="fa-solid fa-cube"></i>
+                      </div>
+                      <div class="text">
+                        <span>Sodium</span>
+                        <strong>920mg</strong>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tips -->
+              <div class="tab-pane fade" id="tips">
+                <div class="chef-tips">
+                  <div class="tip-item">
+                    <span class="tip-icon">
+                      <i class="fa-solid fa-check"></i>
+                    </span>
+                    <p>
+                      Don't press down on burgers while cooking - keeps them
+                      juicy
+                    </p>
+                  </div>
+
+                  <div class="tip-item">
+                    <span class="tip-icon">
+                      <i class="fa-solid fa-check"></i>
+                    </span>
+                    <p>
+                      Make indent in center to prevent burger from puffing up
+                    </p>
+                  </div>
+
+                  <div class="tip-item">
+                    <span class="tip-icon">
+                      <i class="fa-solid fa-check"></i>
+                    </span>
+                    <p>Let patties rest for 2-3 minutes before serving</p>
+                  </div>
+
+                  <div class="tip-item">
+                    <span class="tip-icon">
+                      <i class="fa-solid fa-check"></i>
+                    </span>
+                    <p>Toast buns for better texture and flavor</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <button
+              id="randomBtn"
+              class="btn btn-lg button-try"
+              style="width: fit-content"
+            >
+              <i class="fa-solid fa-rotate"></i>
+              Try Another Recipe
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+  </body>
+</html>
